@@ -1,0 +1,1 @@
+export default a=>a.map(b=>b.slice().reverse().map((c,i)=>String.fromCodePoint(c-i*3%11)).join(""))
